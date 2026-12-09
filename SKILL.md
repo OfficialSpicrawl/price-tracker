@@ -52,7 +52,7 @@ Columns: `NAME  PRICE  CHANGE  STOCK  NOTE`.
 
 ## Cost
 
-A plain fetch scrape is 1 credit per product per check. `mode: "auto"` may escalate to JS rendering (3 credits) or a full browser (8). Requests use `cache: false`, so every check is billed. Budget: products x checks per month; 10 products once a day is ~300 credits, hourly ~7,200 (over the free 1,000). On the free plan keep the product list short and the interval long (every few hours or daily), and give the user the estimate before starting `--every` or cron.
+A plain fetch scrape is 1 credit per product per check. `mode: "auto"` may escalate to JS rendering (1 credit) or a full browser (2). Requests use `cache: false`, so every check is billed. Budget: products x checks per month; 10 products once a day is ~300 credits, hourly ~7,200 (over the free 1,000). On the free plan keep the product list short and the interval long (every few hours or daily), and give the user the estimate before starting `--every` or cron.
 
 To schedule without `--every`, run once per tick from cron: `0 * * * * cd /path/to/price-tracker && /usr/bin/node track.mjs >> tracker.log 2>&1` (set the env vars above the job).
 

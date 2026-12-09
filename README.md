@@ -130,7 +130,7 @@ jobs:
 
 ## Credits
 
-- A plain fetch scrape costs 1 credit. A page that needs JavaScript rendering costs more (3 credits; 8 for a full Chromium), and `mode: "auto"` bills only the step that worked.
+- A plain fetch scrape costs 1 credit. `mode: "auto"` climbs to JavaScript rendering (1 credit) and then a full browser (2 credits) only when the page is blocked or empty, and bills only the step that worked.
 - Failed requests cost 0.
 - Each run prints the credits it used and how many are left this month.
 - Budget: products x checks per month. Ten products once a day is about 300 credits; the same ten hourly is about 7,200.
